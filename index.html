@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#101522"><title>АНЯ — 3D интерактивный сериал</title><link rel="stylesheet" href="style.css"></head>
+<body><main id="game"><canvas id="view"></canvas><div class="vignette"></div>
+<header><div class="logo">АНЯ <span>· 3D STORY</span></div><div id="episodeLabel">ЭПИЗОД 01</div></header>
+<div id="frame" class="hidden"><img id="frameImg" alt="Кадр из видео серии"><div id="frameTag"></div></div>
+<div id="plank" class="hidden"><div class="meterTitle">ВЫНОСЛИВОСТЬ <b id="meterText">100%</b></div><div class="meter"><div id="meterFill"></div><i id="needle"></i></div><div id="tapText">ТАПАЙ, ЧТОБЫ ДЕРЖАТЬ ПЛАНКУ</div></div>
+<div id="dance" class="hidden"><div class="danceTitle">ЛЕБЕДИНОЕ ОЗЕРО<small>ПОПАДАЙ В РИТМ</small></div><div id="bigArrow">↑</div><div id="danceFeedback">ГОТОВЬСЯ</div><div class="pad"><button data-dir="up" class="up">↑</button><button data-dir="left" class="left">←</button><button data-dir="down" class="down">↓</button><button data-dir="right" class="right">→</button></div><div id="danceCount">0 / 12</div></div>
+<div id="dialog"><small id="speaker">СЕРИЯ 01</small><p id="text">Войдём в историю глазами Ани.</p></div>
+<div id="bottom"><span id="sceneTitle">СЕРИЯ · ПЕРВАЯ СЦЕНА</span><button id="next">НАЧАТЬ <b>↗</b></button></div>
+<div id="intro" class="overlay"><section><small>ПОДАРОЧНАЯ 3D-ИГРА</small><h1>СЕРИАЛ<br><em>АНИ</em></h1><p>Ты — Аня. Камера показывает происходящее от первого лица. Начинаем с «Лебединого озера» из первой серии, затем пройдём сцены обеих серий и игровую планку.</p><div class="tags">FIRST PERSON · 3D · PHONE + PC</div><button id="start">ВОЙТИ В СЕРИАЛ <b>→</b></button><footer>Для лучшего вида поверни телефон горизонтально.</footer></section></div>
+<div id="ending" class="overlay hidden"><section><small>КОНЕЦ ЭТОЙ ВЕРСИИ</small><h1>TO BE<br><em>CONTINUED</em></h1><p>Кадры ваших серий встроены в игровые сцены. Персонажи и декорации пересозданы в стилизованном 3D, а исходные кадры сохранены как сюжетные проекции.</p><button id="replay">СЫГРАТЬ СНОВА ↻</button></section></div>
+</main><script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r160/three.min.js"></script><script src="game.js"></script></body></html>
